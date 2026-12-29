@@ -17,7 +17,7 @@ Final project for the blockchain business design course, S1 ICT Business Managem
 | `whitepaper.html`, `wp/` | The white paper as a web page, with chapter links, figures and references. The website's White paper buttons open it. |
 | `wp-links.js` | Makes the PDF buttons save the file when the site is viewed inside Claude's preview; on Vercel the buttons are plain links. |
 | `whitepaper.pdf` | The Tellr white paper: value proposition, market problem, business design, economic logic, blockchain roles, roadmap, competition, token launch, FAQs and appendix. |
-| `index.html`, `style.css`, `app.js`, `favicon.svg` | The Tellr website, live at https://tellr-three.vercel.app. It includes a wallet-free simulation and a live demo that talks to the contracts on Sepolia through MetaMask. |
+| `index.html`, `style.css`, `app.js`, `favicon.svg` | The Tellr website, live at https://tellr-three.vercel.app. `app.js` reads the live supply, campaign and chapter counts from the contracts on Sepolia. |
 | `contracts/TellrToken.sol` | ERC-20 token TELLR. Fixed supply of 1,000,000,000: 55% public sale, 15% exchange stock, 15% app costs, 15% team. |
 | `contracts/TellrAds.sol` | Holds the brand's ad budget in escrow. Only the Tellr validator can confirm a view, and each view ID is paid once. 1 view = 2 TELLR: 70% reader, 30% Tellr. Unused budget goes back to the brand. |
 | `contracts/TellrChapters.sol` | Writers register a chapter by the hash of its text (a copied text is rejected). Readers unlock a chapter for 7 TELLR: 90% writer, 10% Tellr. |
@@ -44,7 +44,7 @@ All three contracts are verified on Sourcify (exact match), so anyone can read t
 | TellrAds | `0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c` | [Etherscan](https://sepolia.etherscan.io/address/0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c) · [Blockscout](https://eth-sepolia.blockscout.com/address/0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c?tab=contract) |
 | TellrChapters | `0x70919b837e79bf4548043cd8c8678c89161dd51c` | [Etherscan](https://sepolia.etherscan.io/address/0x70919b837e79bf4548043cd8c8678c89161dd51c) · [Blockscout](https://eth-sepolia.blockscout.com/address/0x70919b837e79bf4548043cd8c8678c89161dd51c?tab=contract) |
 
-Team wallet (deployer, validator and treasury for the demo): `0xA4cd8FABA21fFdff9bB51597531445C59A2742dA`
+Team wallet (deployer, validator and treasury on the testnet): `0xA4cd8FABA21fFdff9bB51597531445C59A2742dA`
 
 Deploy transactions:
 - TellrToken: [0xf8387b6d…212bcaed](https://sepolia.etherscan.io/tx/0xf8387b6df1ee49ede240e36bbe82c9ed3008b5437980e5e50d85e682212bcaed)
@@ -59,11 +59,5 @@ Compiler: solc 0.8.34, optimizer off, EVM version osaka, OpenZeppelin Contracts 
 2. Copy the `contracts` and `tests` folders in.
 3. Compile each contract (Solidity 0.8.20 or newer).
 4. Plugin manager: turn on **Solidity unit testing**, then press **Run**. Expected result: Passed 8, Failed 0.
-
-## Try the live demo
-
-Open the website, go to **Try Tellr**:
-- **Try it (no wallet):** watch 5 ads, unlock a chapter and see where every rupiah goes. You can also pretend to be a bot and see the view rejected.
-- **On-chain (MetaMask):** connect MetaMask on Sepolia. Anyone can register a chapter. Locking ad budget and unlocking chapters need TELLR, which on the testnet only the team wallet holds. Only the team wallet (the Tellr validator) can confirm ad views; every other wallet is rejected, which is the anti-bot rule.
 
 Tellr is a student prototype. On the Sepolia testnet TELLR has no real money value, and nothing here is an offer to buy or sell tokens.

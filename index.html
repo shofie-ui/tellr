@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tellr (TELLR) · The reader-first story economy</title>
-  <meta name="claude:search" content="Tellr token website: a reading app where readers unlock chapters by watching a few short ads, brands pay only for real views with the TELLR token, and writers keep 90% of each chapter. Clean white token-project site with stat bands, an ecosystem diagram, tokenomics, roadmap, team, a live testnet demo and a white paper to read on the site or as a PDF. Similar to the Basic Attention Token (BAT) site.">
+  <meta name="claude:search" content="Tellr token website: a reading app where readers unlock chapters by watching a few short ads, brands pay only for real views with the TELLR token, and writers keep 90% of each chapter. Clean white token-project site with stat bands, an ecosystem diagram, tokenomics, the smart contracts on the Sepolia testnet, roadmap, team and a white paper to read on the site or as a PDF. Similar to the Basic Attention Token (BAT) site.">
   <meta name="description" content="TELLR is the token behind Tellr: readers unlock chapters by watching a few short ads, brands pay only for real human views, and writers keep 90% of what their chapters earn. Live on the Sepolia testnet.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,8 +16,8 @@
 <body>
 
 <div class="promo"><div class="wrap">
-  <span><i class="fa-solid fa-flask"></i> Tellr is live on the Sepolia testnet: unlock a chapter with 5 short ads.</span>
-  <a href="#demo">Try the demo</a>
+  <span><i class="fa-solid fa-flask"></i> Tellr&rsquo;s three smart contracts are live and verified on the Sepolia testnet.</span>
+  <a href="#contracts">See the contracts</a>
 </div></div>
 
 <header class="top"><div class="wrap">
@@ -34,8 +34,7 @@
     <a href="#roadmap" class="hide-md">Roadmap</a>
     <a href="#team" class="hide-md">Team</a>
     <a href="#faq">FAQ</a>
-    <a class="pill small outline wp" href="whitepaper.html"><i class="fa-regular fa-file-lines"></i> White paper</a>
-    <a class="pill small" href="#demo"><i class="fa-solid fa-play"></i> Try the demo</a>
+    <a class="pill small wp" href="whitepaper.html"><i class="fa-regular fa-file-lines"></i> White paper</a>
   </nav>
 </div></header>
 
@@ -45,8 +44,8 @@
     <h1><b>TELLR:</b> Building the reader-first story economy.</h1>
     <p class="lead">TELLR is the token behind Tellr, a reading app where readers unlock chapters by watching a few short ads, brands pay only for real human attention, and writers keep 90% of what their chapters earn. <a href="#roadmap">Tellr Roadmap 1.0</a> takes it from the Sepolia testnet to launch.</p>
     <div class="hero-ctas">
-      <a class="pill" href="#demo"><i class="fa-solid fa-play"></i> Try the Tellr demo</a>
-      <a class="pill outline" href="whitepaper.html"><i class="fa-regular fa-file-lines"></i> Read the white paper</a>
+      <a class="pill" href="whitepaper.html"><i class="fa-regular fa-file-lines"></i> Read the white paper</a>
+      <a class="pill outline" href="#how"><i class="fa-solid fa-diagram-project"></i> How Tellr works</a>
     </div>
     <div class="docs">
       <a href="whitepaper.pdf" id="wp-link" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> White paper PDF (26 pages)</a>
@@ -244,7 +243,7 @@
     <div class="who"><span class="ic"><i class="fa-solid fa-book-open-reader"></i></span><div>
       <h3>Read for free, earn from your attention</h3>
       <p>Watch 5 short ads between chapters and earn 7 TELLR, enough to unlock the next chapter. 70% of every real view goes to you.</p>
-      <a class="pill white small" href="#demo">Try it now <i class="fa-solid fa-chevron-right"></i></a></div></div>
+      <a class="pill white small" href="#token">About the TELLR token <i class="fa-solid fa-chevron-right"></i></a></div></div>
     <div class="who"><span class="ic"><i class="fa-solid fa-pen-nib"></i></span><div>
       <h3>Writers get paid for every chapter</h3>
       <p>Writers keep 90% of each unlock, 6.3 TELLR (Rp63), and the fingerprint of their text is recorded on-chain as proof it is theirs.</p>
@@ -410,85 +409,12 @@
   </div>
 </div></section>
 
-<!-- DEMO -->
-<section id="demo"><div class="wrap">
-  <h2>Try Tellr</h2>
-  <p class="lead" style="max-width:780px">Play with the idea without a wallet, or use the real smart contracts on the Sepolia testnet with MetaMask. Testnet TELLR has no real money value.</p>
-  <div class="tabs" role="tablist">
-    <button class="on" data-tab="sim" role="tab"><i class="fa-solid fa-mobile-screen"></i> Try it (no wallet)</button>
-    <button data-tab="chain" role="tab"><i class="fa-brands fa-ethereum"></i> On-chain (MetaMask)</button>
-  </div>
-
-  <div class="panel" id="panel-sim">
-    <div class="sim">
-      <div class="phone"><div class="screen">
-        <div class="notch"></div>
-        <div class="app-top"><b>Tellr</b><span class="tag" id="sim-pill">0 TELLR</span></div>
-        <div class="ch">Chapter 13 · Langit Senja <span style="color:var(--muted);font-weight:400">(locked)</span></div>
-        <div class="ln"></div><div class="ln m"></div><div class="ln s"></div>
-        <div class="adplayer"><small>AD <span id="sim-adno">1</span> OF 5</small><div class="nm" id="sim-adname">Glowra Serum</div><div class="track"><i id="sim-bar"></i></div></div>
-        <div class="dots" id="sim-dots"><span></span><span></span><span></span><span></span><span></span></div>
-        <div class="sim-btns">
-          <button class="pill" id="sim-watch"><i class="fa-solid fa-play"></i> Watch ad</button>
-          <button class="pill" id="sim-unlock" disabled style="background:linear-gradient(90deg,#e8408e,#ff6b3d)"><i class="fa-solid fa-unlock"></i> Unlock chapter · 7 TELLR</button>
-          <button class="pill outline small" id="sim-reset"><i class="fa-solid fa-rotate-left"></i> Start again</button>
-        </div>
-        <label class="toggle"><input type="checkbox" id="sim-bot"> Pretend I am a bot</label>
-        <div class="done" id="sim-done">Chapter 13 unlocked!</div>
-      </div></div>
-      <div>
-        <div class="balances">
-          <div class="bal bal-brand"><span>Brand budget (locked)</span><b id="b-brand">10 TELLR</b><small id="b-brand-rp">Rp100 for 5 ads</small></div>
-          <div class="bal bal-reader"><span>Reader</span><b id="b-reader">0 TELLR</b><small id="b-reader-rp">Rp0</small></div>
-          <div class="bal bal-writer"><span>Writer</span><b id="b-writer">0 TELLR</b><small id="b-writer-rp">Rp0</small></div>
-          <div class="bal bal-tellr"><span>Tellr</span><b id="b-tellr">0 TELLR</b><small id="b-tellr-rp">Rp0</small></div>
-        </div>
-        <div class="feed" id="sim-feed"><div class="t-info">Press <b>Watch ad</b>. Each real view pays 2 TELLR: 1.4 to you, 0.6 to Tellr.</div></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="panel" id="panel-chain" hidden>
-    <div class="chain">
-      <div class="card" style="border:1px solid var(--line)">
-        <div class="status"><span class="led" id="led"></span><span id="status-text">Wallet not connected. Live numbers are read from the public Sepolia network.</span></div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
-          <button class="pill" id="btn-connect"><i class="fa-solid fa-wallet"></i> Connect MetaMask</button>
-          <button class="pill light" id="btn-switch" hidden><i class="fa-solid fa-shuffle"></i> Switch to Sepolia</button>
-          <button class="pill outline small" id="btn-refresh"><i class="fa-solid fa-rotate"></i> Refresh</button>
-        </div>
-        <div class="stats">
-          <div class="st"><span>Total supply</span><b id="s-supply">…</b></div>
-          <div class="st"><span>Your TELLR</span><b id="s-balance">connect wallet</b></div>
-          <div class="st"><span>Ad campaigns</span><b id="s-campaigns">…</b></div>
-          <div class="st"><span>Chapters registered</span><b id="s-chapters">…</b></div>
-          <div class="st"><span>Ad budget in the safe</span><b id="s-escrow">…</b></div>
-          <div class="st"><span>Your role</span><b id="s-role">-</b></div>
-        </div>
-        <div class="log" id="log"><div>Ready. Every transaction appears here with a link to Etherscan.</div></div>
-      </div>
-      <div>
-        <div class="act"><h4><span class="role role-brand">Brand</span> Lock budget for 5 ads</h4><p>Puts 10 TELLR (Rp100) into the automatic safe. Needs 2 confirmations: allow, then lock.</p>
-          <button class="pill small" id="a-campaign"><i class="fa-solid fa-lock"></i> Lock 10 TELLR</button></div>
-        <div class="act"><h4><span class="role role-val">Validator</span> Confirm 1 real view</h4><p>Only Tellr's validator wallet may do this. Any other wallet is rejected: that is the anti-bot rule.</p>
-          <div class="row"><input id="i-camp" type="number" min="1" placeholder="campaign #" aria-label="Campaign number"><input id="i-reader" class="wide" placeholder="reader address (default: you)" aria-label="Reader address"></div>
-          <div class="row" style="margin-top:8px"><button class="pill small" id="a-view"><i class="fa-solid fa-circle-check"></i> Confirm view (+1.4 TELLR to reader)</button></div></div>
-        <div class="act"><h4><span class="role role-writer">Writer</span> Register a chapter</h4><p>Stamps the fingerprint (SHA-256) of your text on the blockchain. The same text can't be registered twice.</p>
-          <textarea id="i-text" aria-label="Chapter text">Chapter 13. The sky over the harbour turned orange, and Laras finally opened the letter.</textarea>
-          <button class="pill small" id="a-register"><i class="fa-solid fa-fingerprint"></i> Register chapter</button></div>
-        <div class="act"><h4><span class="role role-reader">Reader</span> Unlock a chapter</h4><p>Pays 7 TELLR: 6.3 to the writer, 0.7 to Tellr. Needs 2 confirmations: allow, then unlock.</p>
-          <div class="row"><input id="i-chapter" type="number" min="1" placeholder="chapter #" aria-label="Chapter number"><button class="pill small" id="a-unlock"><i class="fa-solid fa-unlock"></i> Unlock (7 TELLR)</button></div></div>
-      </div>
-    </div>
-  </div>
-</div></section>
-
 <!-- ROADMAP -->
 <section class="sec-grey" id="roadmap"><div class="wrap">
   <h2>Tellr Roadmap 1.0</h2>
   <p class="lead" style="max-width:760px">From a working testnet prototype to a public launch with an OJK-licensed exchange.</p>
   <div class="road">
-    <div class="m past"><div class="when">Dec 2026 · done</div><h4>Prototype</h4><ul><li>Business design, token model and white paper</li><li>3 contracts live on Sepolia; demo website</li><li>8/8 tests pass, code verified</li></ul></div>
+    <div class="m past"><div class="when">Dec 2026 · done</div><h4>Prototype</h4><ul><li>Business design, token model and white paper</li><li>3 contracts live on Sepolia; website on Vercel</li><li>8/8 tests pass, code verified</li></ul></div>
     <div class="m"><div class="when">Q1 2027</div><h4>Pilot</h4><ul><li>Application to OJK&rsquo;s regulatory sandbox</li><li>Closed test with 20 writers</li><li>First 3 local brands</li></ul></div>
     <div class="m"><div class="when">Q2 2027</div><h4>Beta app</h4><ul><li>Android app with a built-in wallet</li><li>Bot checks on real phones</li><li>Security audit of the contracts</li></ul></div>
     <div class="m"><div class="when">Q3 2027</div><h4>Public launch</h4><ul><li>Public token sale (55%), within OJK&rsquo;s rules</li><li>Listing on an OJK-licensed exchange</li><li>Move to a low-fee Layer-2 network</li></ul></div>
@@ -541,7 +467,7 @@
   </div>
   <div><h4>Overview</h4><a href="#how">How it works</a><a href="#token">TELLR token</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
   <div><h4>Developers</h4><a href="https://github.com/shofie-ui/tellr" id="gh-link-2" target="_blank" rel="noopener">GitHub</a><a href="https://sepolia.etherscan.io/address/0x963253b3228197c67305b4163675d5565880906a#code" target="_blank" rel="noopener">TellrToken</a><a href="https://eth-sepolia.blockscout.com/address/0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c?tab=contract" target="_blank" rel="noopener">TellrAds</a><a href="https://eth-sepolia.blockscout.com/address/0x70919b837e79bf4548043cd8c8678c89161dd51c?tab=contract" target="_blank" rel="noopener">TellrChapters</a></div>
-  <div><h4>Resources</h4><a href="whitepaper.html">White paper</a><a href="whitepaper.pdf" target="_blank" rel="noopener">White paper (PDF)</a><a href="#demo">Try the demo</a><a href="#team">Team</a></div>
+  <div><h4>Resources</h4><a href="whitepaper.html">White paper</a><a href="whitepaper.pdf" target="_blank" rel="noopener">White paper (PDF)</a><a href="#contracts">Smart contracts</a><a href="#team">Team</a></div>
   <div class="fine">Tellr is a student prototype for a university course. The contracts run on the Sepolia testnet, where TELLR has no real money value. Nothing on this site is an offer to buy or sell tokens.</div>
 </div></footer>
 
