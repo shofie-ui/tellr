@@ -6,6 +6,8 @@ Final project for the blockchain business design course, S1 ICT Business Managem
 
 **Team:** Naishilla Suci Rahmadita · Devina Sofie Nadifah · Najla Rihhadatul Amir · M Zayyan Ash Shadiqi
 
+**Live website:** https://tellr-three.vercel.app (deployed on Vercel from this repository)
+
 **White paper:** read it on the website ([whitepaper.html](whitepaper.html)) or as a 26-page PDF ([whitepaper.pdf](whitepaper.pdf)). It is written in the structure of the Basic Attention Token (BAT) white paper.
 
 ## What is in this repository
@@ -15,7 +17,7 @@ Final project for the blockchain business design course, S1 ICT Business Managem
 | `whitepaper.html`, `wp/` | The white paper as a web page, with chapter links, figures and references. The website's White paper buttons open it. |
 | `wp-links.js` | Makes the PDF buttons save the file when the site is viewed inside Claude's preview; on Vercel the buttons are plain links. |
 | `whitepaper.pdf` | The Tellr white paper: value proposition, market problem, business design, economic logic, blockchain roles, roadmap, competition, token launch, FAQs and appendix. |
-| `index.html`, `style.css`, `app.js`, `favicon.svg` | The Tellr website (deployed on Vercel). It includes a wallet-free simulation and a live demo that talks to the contracts on Sepolia through MetaMask. |
+| `index.html`, `style.css`, `app.js`, `favicon.svg` | The Tellr website, live at https://tellr-three.vercel.app. It includes a wallet-free simulation and a live demo that talks to the contracts on Sepolia through MetaMask. |
 | `contracts/TellrToken.sol` | ERC-20 token TELLR. Fixed supply of 1,000,000,000: 55% public sale, 15% exchange stock, 15% app costs, 15% team. |
 | `contracts/TellrAds.sol` | Holds the brand's ad budget in escrow. Only the Tellr validator can confirm a view, and each view ID is paid once. 1 view = 2 TELLR: 70% reader, 30% Tellr. Unused budget goes back to the brand. |
 | `contracts/TellrChapters.sol` | Writers register a chapter by the hash of its text (a copied text is rejected). Readers unlock a chapter for 7 TELLR: 90% writer, 10% Tellr. |
