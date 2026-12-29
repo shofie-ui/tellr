@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tellr (TELLR) · The reader-first story economy</title>
+  <meta name="claude:search" content="Tellr token website: a reading app where readers unlock chapters by watching a few short ads, brands pay only for real views with the TELLR token, and writers keep 90% of each chapter. Clean white token-project site with stat bands, an ecosystem diagram, tokenomics, roadmap, team, a live testnet demo and a white paper to read on the site or as a PDF. Similar to the Basic Attention Token (BAT) site.">
+  <meta name="description" content="TELLR is the token behind Tellr: readers unlock chapters by watching a few short ads, brands pay only for real human views, and writers keep 90% of what their chapters earn. Live on the Sepolia testnet.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="promo"><div class="wrap">
+  <span><i class="fa-solid fa-flask"></i> Tellr is live on the Sepolia testnet: unlock a chapter with 5 short ads.</span>
+  <a href="#demo">Try the demo</a>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Tellr home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b3d"/><stop offset=".5" stop-color="#e8408e"/><stop offset="1" stop-color="#5246e0"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lg1)"/><path d="M24 15c-4-3-10-4-14-3v21c4-1 10 0 14 3 4-3 10-4 14-3V12c-4-1-10 0-14 3z" fill="#fff"/><path d="M24 15v21" stroke="#5246e0" stroke-width="2.4"/></svg>
+    Tellr Token
+  </a>
+  <nav class="menu">
+    <div class="dd"><a href="#ecosystem">Overview</a>
+      <div class="drop"><a href="#how">How it works</a><a href="#ecosystem">TELLR utility</a><a href="#participants">Participants</a><a href="#contracts">Smart contracts</a></div>
+    </div>
+    <a href="#money">Economics</a>
+    <a href="#token" class="hide-md">Token</a>
+    <a href="#roadmap" class="hide-md">Roadmap</a>
+    <a href="#team" class="hide-md">Team</a>
+    <a href="#faq">FAQ</a>
+    <a class="pill small outline wp" href="whitepaper.html"><i class="fa-regular fa-file-lines"></i> White paper</a>
+    <a class="pill small" href="#demo"><i class="fa-solid fa-play"></i> Try the demo</a>
+  </nav>
+</div></header>
+
+<!-- HERO -->
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1><b>TELLR:</b> Building the reader-first story economy.</h1>
+    <p class="lead">TELLR is the token behind Tellr, a reading app where readers unlock chapters by watching a few short ads, brands pay only for real human attention, and writers keep 90% of what their chapters earn. <a href="#roadmap">Tellr Roadmap 1.0</a> takes it from the Sepolia testnet to launch.</p>
+    <div class="hero-ctas">
+      <a class="pill" href="#demo"><i class="fa-solid fa-play"></i> Try the Tellr demo</a>
+      <a class="pill outline" href="whitepaper.html"><i class="fa-regular fa-file-lines"></i> Read the white paper</a>
+    </div>
+    <div class="docs">
+      <a href="whitepaper.pdf" id="wp-link" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> White paper PDF (26 pages)</a>
+      <a href="https://github.com/shofie-ui/tellr/tree/main/contracts" id="gh-link" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Smart contracts on GitHub</a>
+      <a href="https://sepolia.etherscan.io/address/0x963253b3228197c67305b4163675d5565880906a#code" target="_blank" rel="noopener"><i class="fa-brands fa-ethereum"></i> TELLR on Etherscan</a>
+    </div>
+  </div>
+  <div class="hero-art">
+<svg viewBox="0 0 540 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A reader, a writer and a brand standing on stacks of TELLR coins">
+<circle cx="275" cy="250" r="215" fill="#f1efff"/><circle cx="430" cy="110" r="60" fill="#ffe5f1"/><circle cx="110" cy="140" r="44" fill="#fff1c2"/>
+<rect x="62" y="444" width="116" height="15" fill="#b52a6c"/>
+<ellipse cx="120" cy="459" rx="58" ry="12" fill="#b52a6c"/>
+<ellipse cx="120" cy="444" rx="58" ry="12" fill="#e8408e"/>
+<path d="M62 451 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="62" y="429" width="116" height="15" fill="#b52a6c"/>
+<ellipse cx="120" cy="444" rx="58" ry="12" fill="#b52a6c"/>
+<ellipse cx="120" cy="429" rx="58" ry="12" fill="#e8408e"/>
+<path d="M62 436 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="62" y="414" width="116" height="15" fill="#b52a6c"/>
+<ellipse cx="120" cy="429" rx="58" ry="12" fill="#b52a6c"/>
+<ellipse cx="120" cy="414" rx="58" ry="12" fill="#e8408e"/>
+<path d="M62 421 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="62" y="399" width="116" height="15" fill="#b52a6c"/>
+<ellipse cx="120" cy="414" rx="58" ry="12" fill="#b52a6c"/>
+<ellipse cx="120" cy="399" rx="58" ry="12" fill="#e8408e"/>
+<path d="M62 406 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="62" y="384" width="116" height="15" fill="#b52a6c"/>
+<ellipse cx="120" cy="399" rx="58" ry="12" fill="#b52a6c"/>
+<ellipse cx="120" cy="384" rx="58" ry="12" fill="#e8408e"/>
+<path d="M62 391 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="62" y="369" width="116" height="15" fill="#b52a6c"/>
+<ellipse cx="120" cy="384" rx="58" ry="12" fill="#b52a6c"/>
+<ellipse cx="120" cy="369" rx="58" ry="12" fill="#e8408e"/>
+<path d="M62 376 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<ellipse cx="120" cy="369" rx="40" ry="7.5" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+<rect x="217" y="444" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="459" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="444" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 451 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="429" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="444" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="429" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 436 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="414" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="429" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="414" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 421 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="399" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="414" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="399" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 406 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="384" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="399" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="384" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 391 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="369" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="384" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="369" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 376 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="354" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="369" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="354" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 361 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="339" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="354" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="339" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 346 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="324" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="339" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="324" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 331 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="217" y="309" width="116" height="15" fill="#3527b0"/>
+<ellipse cx="275" cy="324" rx="58" ry="12" fill="#3527b0"/>
+<ellipse cx="275" cy="309" rx="58" ry="12" fill="#5246e0"/>
+<path d="M217 316 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<ellipse cx="275" cy="309" rx="40" ry="7.5" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+<rect x="372" y="444" width="116" height="15" fill="#d9481c"/>
+<ellipse cx="430" cy="459" rx="58" ry="12" fill="#d9481c"/>
+<ellipse cx="430" cy="444" rx="58" ry="12" fill="#ff6b3d"/>
+<path d="M372 451 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="372" y="429" width="116" height="15" fill="#d9481c"/>
+<ellipse cx="430" cy="444" rx="58" ry="12" fill="#d9481c"/>
+<ellipse cx="430" cy="429" rx="58" ry="12" fill="#ff6b3d"/>
+<path d="M372 436 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="372" y="414" width="116" height="15" fill="#d9481c"/>
+<ellipse cx="430" cy="429" rx="58" ry="12" fill="#d9481c"/>
+<ellipse cx="430" cy="414" rx="58" ry="12" fill="#ff6b3d"/>
+<path d="M372 421 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<rect x="372" y="399" width="116" height="15" fill="#d9481c"/>
+<ellipse cx="430" cy="414" rx="58" ry="12" fill="#d9481c"/>
+<ellipse cx="430" cy="399" rx="58" ry="12" fill="#ff6b3d"/>
+<path d="M372 406 h116" stroke="#ffffff" stroke-opacity=".25" stroke-width="2"/>
+<ellipse cx="430" cy="399" rx="40" ry="7.5" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+<rect x="103" y="307" width="13" height="64" rx="6" fill="#283650"/>
+<rect x="124" y="307" width="13" height="64" rx="6" fill="#283650"/>
+<ellipse cx="109" cy="371" rx="11" ry="5" fill="#1f2430"/>
+<ellipse cx="131" cy="371" rx="11" ry="5" fill="#1f2430"/>
+<rect x="89" y="215" width="62" height="100" rx="26" fill="#e8408e"/>
+<rect x="113" y="203" width="14" height="16" rx="5" fill="#f2c6a0"/>
+<circle cx="120" cy="185" r="24" fill="#f2c6a0"/>
+<path d="M95 185 C 93 157, 147 155, 145 181 C 134 171, 112 169, 95 185 Z" fill="#2b1d16"/>
+<circle cx="112" cy="187" r="2.6" fill="#1f2430"/><circle cx="128" cy="187" r="2.6" fill="#1f2430"/>
+<path d="M113 198 q7 6 14 0" stroke="#1f2430" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="78" y="243" width="16" height="46" rx="8" fill="#e8408e"/><rect x="146" y="243" width="16" height="46" rx="8" fill="#e8408e"/>
+<path d="M120 259 l-34 -8 v34 l34 8 z" fill="#ffffff" stroke="#1f2430" stroke-width="2"/><path d="M120 259 l34 -8 v34 l-34 8 z" fill="#f4f2ff" stroke="#1f2430" stroke-width="2"/>
+<path d="M94 265 l18 4 M94 273 l18 4 M128 269 l18 -4 M128 277 l18 -4" stroke="#b9b6ef" stroke-width="2"/>
+<rect x="258" y="247" width="13" height="64" rx="6" fill="#283650"/>
+<rect x="279" y="247" width="13" height="64" rx="6" fill="#283650"/>
+<ellipse cx="264" cy="311" rx="11" ry="5" fill="#1f2430"/>
+<ellipse cx="286" cy="311" rx="11" ry="5" fill="#1f2430"/>
+<rect x="244" y="155" width="62" height="100" rx="26" fill="#5246e0"/>
+<rect x="268" y="143" width="14" height="16" rx="5" fill="#c98b5b"/>
+<circle cx="275" cy="125" r="24" fill="#c98b5b"/>
+<path d="M250 125 C 248 97, 302 95, 300 121 C 289 111, 267 109, 250 125 Z" fill="#1c1410"/>
+<circle cx="267" cy="127" r="2.6" fill="#1f2430"/><circle cx="283" cy="127" r="2.6" fill="#1f2430"/>
+<path d="M268 138 q7 6 14 0" stroke="#1f2430" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="231" y="171" width="16" height="52" rx="8" fill="#5246e0"/>
+<rect x="299" y="115" width="16" height="58" rx="8" fill="#5246e0" transform="rotate(18 307 171)"/>
+<circle cx="327" cy="115" r="9" fill="#c98b5b"/>
+<path d="M325 111 l14 -34 l7 3 l-12 35 z" fill="#ff6b3d" stroke="#1f2430" stroke-width="2"/><path d="M339 77 l7 3 l2 -8 z" fill="#1f2430"/>
+<rect x="413" y="337" width="13" height="64" rx="6" fill="#283650"/>
+<rect x="434" y="337" width="13" height="64" rx="6" fill="#283650"/>
+<ellipse cx="419" cy="401" rx="11" ry="5" fill="#1f2430"/>
+<ellipse cx="441" cy="401" rx="11" ry="5" fill="#1f2430"/>
+<rect x="399" y="245" width="62" height="100" rx="26" fill="#ff6b3d"/>
+<rect x="423" y="233" width="14" height="16" rx="5" fill="#8d5a3b"/>
+<circle cx="430" cy="215" r="24" fill="#8d5a3b"/>
+<path d="M405 215 C 403 187, 457 185, 455 211 C 444 201, 422 199, 405 215 Z" fill="#151010"/>
+<circle cx="422" cy="217" r="2.6" fill="#1f2430"/><circle cx="438" cy="217" r="2.6" fill="#1f2430"/>
+<path d="M423 228 q7 6 14 0" stroke="#1f2430" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="456" y="261" width="16" height="52" rx="8" fill="#ff6b3d"/>
+<rect x="372" y="251" width="40" height="16" rx="8" fill="#ff6b3d"/>
+<path d="M370 249 l-34 -16 v40 l34 -14 z" fill="#ffd23f" stroke="#1f2430" stroke-width="2"/><rect x="364 " y="251" width="10" height="14" rx="3" fill="#1f2430"/>
+<path d="M326 233 q-10 14 0 28 M316 225 q-16 22 0 44" stroke="#ff6b3d" stroke-width="3" fill="none" stroke-linecap="round"/>
+<defs><linearGradient id="hc1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5246e0"/><stop offset="1" stop-color="#e8408e"/></linearGradient></defs><circle cx="470" cy="58" r="22" fill="url(#hc1)" stroke="#ffffff" stroke-width="3"/><path d="M460.76 49.64 h18.48 M470 49.64 v17.6" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+<defs><linearGradient id="hc2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b3d"/><stop offset="1" stop-color="#e8408e"/></linearGradient></defs><circle cx="60" cy="300" r="16" fill="url(#hc2)" stroke="#ffffff" stroke-width="3"/><path d="M53.28 293.92 h13.44 M60 293.92 v12.8" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round"/>
+<defs><linearGradient id="hc3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a34d6"/><stop offset="1" stop-color="#5246e0"/></linearGradient></defs><circle cx="205" cy="60" r="13" fill="url(#hc3)" stroke="#ffffff" stroke-width="3"/><path d="M199.54 55.06 h10.92 M205 55.06 v10.4" stroke="#ffffff" stroke-width="3.0" stroke-linecap="round"/>
+<text x="120" y="490" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="600" fill="#4a5164">Reader</text><text x="275" y="490" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="600" fill="#4a5164">Writer</text><text x="430" y="490" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="600" fill="#4a5164">Brand</text>
+</svg>
+  </div>
+</div></section>
+
+<!-- STATS BAND -->
+<section class="band-slate"><div class="wrap">
+  <div class="live">Live on the Sepolia testnet</div>
+  <p>Since December 2026, <span class="hl">Tellr's smart contracts have run on Ethereum's Sepolia testnet</span>: a fixed supply of <b id="h-supply">1,000,000,000</b> TELLR, <b>3 verified contracts</b>, <b>8 of 8 tests passing</b>, <b id="h-campaigns">0</b> ad campaigns and <b id="h-chapters">0</b> registered chapters so far. Every split rule, 70/30 for ads and 90/10 for chapters, is public on-chain, so readers, writers and brands never have to take Tellr's word for it.</p>
+  <a class="pill light" href="#contracts">See the contracts <i class="fa-solid fa-chevron-right"></i></a>
+</div></section>
+
+<!-- WHITE PAPER -->
+<section class="wp-band" id="whitepaper"><div class="wrap">
+  <a class="wp-cover" href="whitepaper.html"><img src="wp/cover.webp" width="840" height="1188" loading="lazy" alt="Cover of the Tellr (TELLR) white paper, version 1.0"></a>
+  <div>
+    <h2>Read the Tellr white paper</h2>
+    <p class="lead">Version 1.0, December 2026. It sets out the business design, the token economy and the blockchain&rsquo;s roles in the same seven chapters as the Basic Attention Token white paper.</p>
+    <ol class="wp-list">
+      <li><a href="whitepaper.html#ch-1"><b>1</b>Value Proposition</a></li>
+      <li><a href="whitepaper.html#ch-2"><b>2</b>Introduction</a></li>
+      <li><a href="whitepaper.html#ch-3"><b>3</b>A New Deal: Attention-Based Story Economics</a></li>
+      <li><a href="whitepaper.html#ch-4"><b>4</b>Business Landscape</a></li>
+      <li><a href="whitepaper.html#ch-5"><b>5</b>Token Launch</a></li>
+      <li><a href="whitepaper.html#ch-6"><b>6</b>Tellr FAQs</a></li>
+      <li><a href="whitepaper.html#ch-7"><b>7</b>Appendix</a></li>
+    </ol>
+    <div class="hero-ctas">
+      <a class="pill" href="whitepaper.html"><i class="fa-solid fa-book-open"></i> Read it on the website</a>
+      <a class="pill outline" href="whitepaper.pdf" target="_blank" rel="noopener"><i class="fa-regular fa-file-pdf"></i> Open the PDF</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- ECOSYSTEM CARDS -->
+<section class="sec-grey" id="ecosystem"><div class="wrap">
+  <h2 class="center">The Tellr 1.0 ecosystem: coming in 2027</h2>
+  <div class="cards c3" style="margin-top:40px">
+    <div class="card">
+      <div class="card-head"><span class="ic"><i class="fa-solid fa-bullhorn"></i></span>TELLR Ads</div><hr>
+      <ul><li>Brands lock their ad budget in an on-chain safe</li><li>Only real, validated views are paid: 2 TELLR each</li><li>70% to the reader, 30% to Tellr; unused budget goes back</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-head"><span class="ic"><i class="fa-solid fa-book-open"></i></span>TELLR Chapters</div><hr>
+      <ul><li>Unlock any chapter for 7 TELLR, the reward from 5 ads</li><li>90% to the writer, 10% to Tellr, paid instantly</li><li>Each chapter's text fingerprint proves who wrote it</li></ul>
+    </div>
+    <div class="card">
+      <div class="card-head"><span class="ic"><i class="fa-solid fa-wallet"></i></span>TELLR Wallet</div><hr>
+      <ul><li>TELLR sits in the reader's own wallet (MetaMask)</li><li>Writers swap TELLR for rupiah on an OJK-licensed exchange</li><li>Fixed supply: no new TELLR is ever created</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- PARTICIPANTS -->
+<section class="band-indigo" id="participants"><div class="wrap">
+  <div>
+    <h2>Readers earn TELLR in Tellr</h2>
+    <div class="who"><span class="ic"><i class="fa-solid fa-book-open-reader"></i></span><div>
+      <h3>Read for free, earn from your attention</h3>
+      <p>Watch 5 short ads between chapters and earn 7 TELLR, enough to unlock the next chapter. 70% of every real view goes to you.</p>
+      <a class="pill white small" href="#demo">Try it now <i class="fa-solid fa-chevron-right"></i></a></div></div>
+    <div class="who"><span class="ic"><i class="fa-solid fa-pen-nib"></i></span><div>
+      <h3>Writers get paid for every chapter</h3>
+      <p>Writers keep 90% of each unlock, 6.3 TELLR (Rp63), and the fingerprint of their text is recorded on-chain as proof it is theirs.</p>
+      <a class="pill white small" href="#how">How it works <i class="fa-solid fa-chevron-right"></i></a></div></div>
+    <div class="who"><span class="ic"><i class="fa-solid fa-bullhorn"></i></span><div>
+      <h3>Brands pay only for real people</h3>
+      <p>Brands buy TELLR and lock it for ad views. Bots are rejected, every view is paid once, and unused budget comes back.</p>
+      <a class="pill white small" href="#money">See the money flow <i class="fa-solid fa-chevron-right"></i></a></div></div>
+  </div>
+  <div class="eco">
+<svg viewBox="-86 -6 642 506" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brands pay readers for real ad views, readers unlock writers' chapters, writers sell TELLR to brands">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#ffffff"/></marker><linearGradient id="ecg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b3d"/><stop offset=".5" stop-color="#e8408e"/><stop offset="1" stop-color="#5246e0"/></linearGradient></defs>
+<circle cx="235" cy="235" r="222" fill="#ffffff" fill-opacity=".07"/>
+<circle cx="235" cy="235" r="140" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="2" stroke-dasharray="6 7"/>
+<path d="M300.7 111.4 A 140 140 0 0 1 374.9 239.9" fill="none" stroke="#ffffff" stroke-width="3" marker-end="url(#ah)"/>
+<text x="385.7" y="153.0" text-anchor="start" font-family="Poppins, Arial" font-size="14" font-weight="600" fill="#ffffff">unlock chapters</text>
+<path d="M309.2 353.7 A 140 140 0 0 1 160.8 353.7" fill="none" stroke="#ffffff" stroke-width="3" marker-end="url(#ah)"/>
+<text x="235.0" y="410.0" text-anchor="middle" font-family="Poppins, Arial" font-size="14" font-weight="600" fill="#ffffff">sell TELLR</text>
+<path d="M95.1 239.9 A 140 140 0 0 1 169.3 111.4" fill="none" stroke="#ffffff" stroke-width="3" marker-end="url(#ah)"/>
+<text x="84.3" y="153.0" text-anchor="end" font-family="Poppins, Arial" font-size="14" font-weight="600" fill="#ffffff">pay for real views</text>
+<circle cx="235.0" cy="95.0" r="46" fill="#ffffff" fill-opacity=".16"/>
+<circle cx="235.0" cy="95.0" r="36" fill="#e8408e" stroke="#ffffff" stroke-width="4"/>
+<circle cx="235.0" cy="88.0" r="11" fill="#f2c6a0"/>
+<path d="M217.0 117.0 q18 -26 36 0" fill="#ffffff"/>
+<text x="235.0" y="157.0" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="600" fill="#ffffff">Readers</text>
+<circle cx="356.2" cy="305.0" r="46" fill="#ffffff" fill-opacity=".16"/>
+<circle cx="356.2" cy="305.0" r="36" fill="#3527b0" stroke="#ffffff" stroke-width="4"/>
+<circle cx="356.2" cy="298.0" r="11" fill="#c98b5b"/>
+<path d="M338.2 327.0 q18 -26 36 0" fill="#ffffff"/>
+<text x="356.2" y="367.0" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="600" fill="#ffffff">Writers</text>
+<circle cx="113.8" cy="305.0" r="46" fill="#ffffff" fill-opacity=".16"/>
+<circle cx="113.8" cy="305.0" r="36" fill="#ff6b3d" stroke="#ffffff" stroke-width="4"/>
+<circle cx="113.8" cy="298.0" r="11" fill="#8d5a3b"/>
+<path d="M95.8 327.0 q18 -26 36 0" fill="#ffffff"/>
+<text x="113.8" y="367.0" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="600" fill="#ffffff">Brands</text>
+<circle cx="235" cy="235" r="54" fill="url(#ecg)" stroke="#ffffff" stroke-width="4"/>
+<path d="M235 215 c-8 -6 -20 -8 -30 -6 v40 c10 -2 22 0 30 6 c8 -6 20 -8 30 -6 v-40 c-10 -2 -22 0 -30 6 z" fill="#ffffff"/><path d="M235 215 v40" stroke="#5246e0" stroke-width="3"/>
+<text x="235" y="315" text-anchor="middle" font-family="Poppins, Arial" font-size="15" font-weight="700" fill="#ffffff">TELLR</text>
+</svg>
+  </div>
+</div></section>
+
+<!-- KEY NUMBERS -->
+<section style="padding-bottom:0"><div class="wrap center">
+  <h2 class="blue-title">Out of every Rp100 a brand spends,<br>Rp63 reaches the writer</h2>
+</div></section>
+<section class="sec-grey" style="margin-top:44px"><div class="wrap">
+  <div class="cards c4">
+    <div class="card stat-card"><div class="top"><span class="ic"><i class="fa-solid fa-pen-nib"></i></span>Writer's share</div><div class="num">Rp63</div><p class="sub">90% of each chapter unlock</p>
+      <div class="bars"><div class="bar"><i style="width:63%;background:#4fae1c"></i></div><div class="legend-mini"><span>Rp0</span><span>Rp100</span></div></div></div>
+    <div class="card stat-card"><div class="top"><span class="ic"><i class="fa-solid fa-book-open-reader"></i></span>Reader's reward</div><div class="num">7 TELLR</div><p class="sub">from 5 real ad views (Rp70)</p>
+      <div class="bars"><div class="bar"><i style="width:70%;background:#e8408e"></i></div><div class="legend-mini"><span>Rp0</span><span>Rp100</span></div></div></div>
+    <div class="card stat-card"><div class="top"><span class="ic"><i class="fa-solid fa-store"></i></span>Tellr's revenue</div><div class="num">Rp37</div><p class="sub">30% of ads + 10% of chapters</p>
+      <div class="bars"><div class="bar"><i style="width:37%;background:#5246e0"></i></div><div class="legend-mini"><span>Rp0</span><span>Rp100</span></div></div></div>
+    <div class="card stat-card"><div class="top"><span class="ic"><i class="fa-solid fa-bullhorn"></i></span>Brand's result</div><div class="num">5 views</div><p class="sub">real people, checked on-chain</p>
+      <div class="bars"><div class="bar"><i style="width:100%;background:#ff6b3d"></i></div><div class="legend-mini"><span>0</span><span>5 views</span></div></div></div>
+  </div>
+  <div class="center" style="margin-top:34px"><a class="pill outline" href="#money">See the full money flow <i class="fa-solid fa-chevron-right"></i></a></div>
+</div></section>
+
+<!-- HOW IT WORKS + MONEY FLOW -->
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="lead" style="max-width:760px">One chapter, from a brand's budget to a writer's pocket. The dashed notes show what happens when something goes differently.</p>
+  <div class="flow">
+    <div class="step"><div class="n">1</div><h4>Writer uploads a chapter</h4><p>The text fingerprint is stamped on-chain, so nobody else can claim it.</p></div>
+    <div class="step"><div class="n">2</div><h4>Brand locks Rp100</h4><p>10 TELLR for 5 views wait in the smart-contract safe.</p></div>
+    <div class="step"><div class="n">3</div><h4>Reader watches 5 short ads</h4><p>Reading stays free. The ads play between chapters.</p><div class="br"><b>Don't want ads?</b> Buy 7 TELLR (Rp70) instead.</div></div>
+    <div class="step"><div class="n">4</div><h4>Tellr checks each view</h4><p>Real phone, watched to the end, under the daily limit.</p><div class="br"><b>Bot?</b> Not paid. The money goes back to the brand.</div></div>
+    <div class="step"><div class="n">5</div><h4>The contract pays each view</h4><p>1.4 TELLR to the reader, 0.6 to Tellr. After 5 ads the reader holds 7 TELLR.</p></div>
+    <div class="step"><div class="n">6</div><h4>Reader unlocks the chapter</h4><p>The reader spends the 7 TELLR earned from the ads.</p></div>
+    <div class="step"><div class="n">7</div><h4>The contract splits the price</h4><p>6.3 TELLR (Rp63) to the writer, 0.7 TELLR (Rp7) to Tellr.</p></div>
+    <div class="step"><div class="n">8</div><h4>Writer cashes out</h4><p>Swaps TELLR for rupiah on an OJK-licensed exchange. The next brand buys it, and the loop repeats.</p></div>
+  </div>
+
+  <div class="money" id="money">
+    <h3>Where the brand's Rp100 goes</h3>
+    <div class="mrow"><div class="mbox in"><b>Brand pays Rp100</b><span>10 TELLR for 5 real views</span></div><div class="mto">→</div>
+      <div class="mbox sc"><b>Smart contract</b><span>checks each view, then splits it</span></div><div class="mto">→</div>
+      <div class="msplit"><div class="mbox rd"><b>Reader 70% · Rp70</b><span>7 TELLR</span></div><div class="mbox tl"><b>Tellr 30% · Rp30</b><span>3 TELLR</span></div></div></div>
+    <div class="mrow"><div class="mbox rd"><b>Reader spends 7 TELLR</b><span>to unlock 1 chapter</span></div><div class="mto">→</div>
+      <div class="mbox sc"><b>Smart contract</b><span>splits the chapter price</span></div><div class="mto">→</div>
+      <div class="msplit"><div class="mbox wr"><b>Writer 90% · Rp63</b><span>6.3 TELLR</span></div><div class="mbox tl"><b>Tellr 10% · Rp7</b><span>0.7 TELLR</span></div></div></div>
+    <div class="mrow"><div class="mbox wr"><b>Writer sells 6.3 TELLR</b><span>on an OJK-licensed exchange</span></div><div class="mto">→</div>
+      <div class="mbox in"><b>Next brand buys it</b><span>for its new ad campaign</span></div><div class="mto">↺</div>
+      <div class="mbox sc"><b>The loop repeats</b><span>no new tokens are created</span></div></div>
+    <div class="mresult"><span>Writer <b>Rp63</b></span><span>Tellr <b>Rp37</b></span><span>Reader <b>1 free chapter</b></span><span>Brand <b>5 real viewers</b></span></div>
+    <p style="margin:22px 0 0;color:var(--ink-2)"><b>With 1,000 readers a day for a month:</b> writers earn about Rp1.89 million, Tellr about Rp1.11 million, and brands spend Rp3 million for 150,000 real views. The money comes from brands' ad budgets, not from new people joining, so it is not a Ponzi scheme.</p>
+  </div>
+</div></section>
+
+<!-- AD NETWORK BAND -->
+<section class="band-purple-top"><div class="wrap center"><h2>An ad network that only pays for real people</h2></div></section>
+<section class="band-lilac"><div class="wrap">
+  <div class="kpis">
+    <div class="k"><b class="w">2 TELLR</b><span>Price per real view (Rp20)</span></div>
+    <div class="k"><b class="w">70%</b><span>Of every view goes to the reader</span></div>
+    <div class="k"><b class="w">1×</b><span>Each view ID is paid only once</span></div>
+    <div class="k"><b class="w">0</b><span>TELLR paid for bot views</span></div>
+  </div>
+  <p>Rp20 per view is about US$1.1 per 1,000 views, inside the usual US$1–3 range for ads in Indonesia. Five short ads per chapter is fewer than apps that ask for up to 30.</p>
+</div></section>
+
+<!-- TOKEN -->
+<section id="token"><div class="wrap">
+  <h2>The TELLR token</h2>
+  <p class="lead" style="max-width:760px">An ERC-20 token on Ethereum with a fixed supply. 1 ETH = 2,800,000 TELLR, based on ETH ≈ Rp28 million (Pluang, 7 Dec 2026) and an illustrative price of Rp10 per TELLR.</p>
+  <div class="tok" style="margin-top:30px">
+    <div>
+      <div class="facts">
+        <div class="fact"><span>TELLR per 1 ETH</span><b>2,800,000</b></div>
+        <div class="fact"><span>Price per TELLR</span><b>≈ Rp10</b></div>
+        <div class="fact"><span>Fixed supply</span><b>1,000,000,000</b></div>
+        <div class="fact"><span>Public sale target</span><b>≈ 196 ETH</b></div>
+        <div class="fact"><span>Standard</span><b>ERC-20</b></div>
+        <div class="fact"><span>Network (now)</span><b>Sepolia testnet</b></div>
+      </div>
+      <h3 style="margin-top:28px">Why TELLR has value</h3>
+      <ul style="color:var(--ink-2);padding-left:20px">
+        <li>Brands must hold TELLR to advertise, so there is steady demand.</li>
+        <li>The supply is fixed: no one can ever create more.</li>
+        <li>More readers bring more ads, and more brands looking for TELLR.</li>
+        <li>Tellr earns from its cut, not from selling new coins.</li>
+      </ul>
+      <p style="color:var(--ink-2)"><b>Why a token, not points?</b> Points only work inside one app, and the app decides their value. TELLR can be sold to the next brand and swapped for rupiah, so writers really get paid, and the split rules are code anyone can check.</p>
+    </div>
+    <div class="card" style="box-shadow:0 10px 30px rgba(31,36,48,.08)">
+      <h3 class="center">Token distribution</h3>
+      <div class="donut" role="img" aria-label="55% public sale, 15% exchange stock, 15% app costs, 15% team"></div>
+      <ul class="legend">
+        <li><span class="sw" style="background:#5246e0"></span><span><b>Public sale</b> · the largest share, more than the team</span><span class="pct">55%</span></li>
+        <li><span class="sw" style="background:#e8408e"></span><span><b>Exchange stock</b> · so TELLR can always be traded</span><span class="pct">15%</span></li>
+        <li><span class="sw" style="background:#ff6b3d"></span><span><b>App costs</b> · servers, bot checks, backup fund</span><span class="pct">15%</span></li>
+        <li><span class="sw" style="background:#283650"></span><span><b>Team</b> · locked for 2 years</span><span class="pct">15%</span></li>
+      </ul>
+      <p class="center" style="margin:16px 0 0;font-weight:600;color:var(--indigo)">No profit promises. TELLR has value because people use it.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- CONTRACTS + BUILT WITH -->
+<section class="sec-grey" id="contracts"><div class="wrap">
+  <h2>Smart contracts</h2>
+  <p class="lead" style="max-width:780px">Three contracts run the token economy. They hold the money and split it by rules nobody can secretly change, not even Tellr. Source code is verified on Sourcify (exact match) and tested in Remix: 8 of 8 tests pass.</p>
+  <div style="margin-top:26px">
+    <div class="contract"><b>TellrToken (TELLR)</b><span class="mono">0x963253b3228197c67305b4163675d5565880906a</span><a target="_blank" rel="noopener" href="https://sepolia.etherscan.io/address/0x963253b3228197c67305b4163675d5565880906a#code">Etherscan <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+    <div class="contract"><b>TellrAds</b><span class="mono">0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c</span><a target="_blank" rel="noopener" href="https://eth-sepolia.blockscout.com/address/0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c?tab=contract">Blockscout <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+    <div class="contract"><b>TellrChapters</b><span class="mono">0x70919b837e79bf4548043cd8c8678c89161dd51c</span><a target="_blank" rel="noopener" href="https://eth-sepolia.blockscout.com/address/0x70919b837e79bf4548043cd8c8678c89161dd51c?tab=contract">Blockscout <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+  </div>
+  <div class="cards c3" style="margin-top:30px">
+    <div class="card"><div class="card-head" style="justify-content:flex-start"><span class="ic"><i class="fa-solid fa-lock"></i></span>Automatic safe</div><p style="margin:12px 0 0;color:var(--ink-2)">The brand's budget leaves only for views the validator confirmed. The rest goes back.</p></div>
+    <div class="card"><div class="card-head" style="justify-content:flex-start"><span class="ic"><i class="fa-solid fa-shield-halved"></i></span>Anti-bot check</div><p style="margin:12px 0 0;color:var(--ink-2)">Only Tellr's validator can confirm a view, and every view ID can be paid only once.</p></div>
+    <div class="card"><div class="card-head" style="justify-content:flex-start"><span class="ic"><i class="fa-solid fa-fingerprint"></i></span>Proof of authorship</div><p style="margin:12px 0 0;color:var(--ink-2)">A chapter's fingerprint and time are stored forever. The same text can't be registered twice.</p></div>
+  </div>
+  <div class="group-label">Built with</div>
+  <div class="logos">
+    <div><span><i class="fa-brands fa-ethereum"></i>Ethereum</span></div>
+    <div><span><i class="fa-solid fa-code"></i>Solidity</span></div>
+    <div><span><i class="fa-solid fa-shield"></i>OpenZeppelin</span></div>
+    <div><span><i class="fa-solid fa-flask"></i>Remix</span></div>
+    <div><span><i class="fa-solid fa-wallet"></i>MetaMask</span></div>
+    <div><span><i class="fa-solid fa-circle-check"></i>Sourcify</span></div>
+  </div>
+</div></section>
+
+<!-- DEMO -->
+<section id="demo"><div class="wrap">
+  <h2>Try Tellr</h2>
+  <p class="lead" style="max-width:780px">Play with the idea without a wallet, or use the real smart contracts on the Sepolia testnet with MetaMask. Testnet TELLR has no real money value.</p>
+  <div class="tabs" role="tablist">
+    <button class="on" data-tab="sim" role="tab"><i class="fa-solid fa-mobile-screen"></i> Try it (no wallet)</button>
+    <button data-tab="chain" role="tab"><i class="fa-brands fa-ethereum"></i> On-chain (MetaMask)</button>
+  </div>
+
+  <div class="panel" id="panel-sim">
+    <div class="sim">
+      <div class="phone"><div class="screen">
+        <div class="notch"></div>
+        <div class="app-top"><b>Tellr</b><span class="tag" id="sim-pill">0 TELLR</span></div>
+        <div class="ch">Chapter 13 · Langit Senja <span style="color:var(--muted);font-weight:400">(locked)</span></div>
+        <div class="ln"></div><div class="ln m"></div><div class="ln s"></div>
+        <div class="adplayer"><small>AD <span id="sim-adno">1</span> OF 5</small><div class="nm" id="sim-adname">Glowra Serum</div><div class="track"><i id="sim-bar"></i></div></div>
+        <div class="dots" id="sim-dots"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="sim-btns">
+          <button class="pill" id="sim-watch"><i class="fa-solid fa-play"></i> Watch ad</button>
+          <button class="pill" id="sim-unlock" disabled style="background:linear-gradient(90deg,#e8408e,#ff6b3d)"><i class="fa-solid fa-unlock"></i> Unlock chapter · 7 TELLR</button>
+          <button class="pill outline small" id="sim-reset"><i class="fa-solid fa-rotate-left"></i> Start again</button>
+        </div>
+        <label class="toggle"><input type="checkbox" id="sim-bot"> Pretend I am a bot</label>
+        <div class="done" id="sim-done">Chapter 13 unlocked!</div>
+      </div></div>
+      <div>
+        <div class="balances">
+          <div class="bal bal-brand"><span>Brand budget (locked)</span><b id="b-brand">10 TELLR</b><small id="b-brand-rp">Rp100 for 5 ads</small></div>
+          <div class="bal bal-reader"><span>Reader</span><b id="b-reader">0 TELLR</b><small id="b-reader-rp">Rp0</small></div>
+          <div class="bal bal-writer"><span>Writer</span><b id="b-writer">0 TELLR</b><small id="b-writer-rp">Rp0</small></div>
+          <div class="bal bal-tellr"><span>Tellr</span><b id="b-tellr">0 TELLR</b><small id="b-tellr-rp">Rp0</small></div>
+        </div>
+        <div class="feed" id="sim-feed"><div class="t-info">Press <b>Watch ad</b>. Each real view pays 2 TELLR: 1.4 to you, 0.6 to Tellr.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="panel-chain" hidden>
+    <div class="chain">
+      <div class="card" style="border:1px solid var(--line)">
+        <div class="status"><span class="led" id="led"></span><span id="status-text">Wallet not connected. Live numbers are read from the public Sepolia network.</span></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+          <button class="pill" id="btn-connect"><i class="fa-solid fa-wallet"></i> Connect MetaMask</button>
+          <button class="pill light" id="btn-switch" hidden><i class="fa-solid fa-shuffle"></i> Switch to Sepolia</button>
+          <button class="pill outline small" id="btn-refresh"><i class="fa-solid fa-rotate"></i> Refresh</button>
+        </div>
+        <div class="stats">
+          <div class="st"><span>Total supply</span><b id="s-supply">…</b></div>
+          <div class="st"><span>Your TELLR</span><b id="s-balance">connect wallet</b></div>
+          <div class="st"><span>Ad campaigns</span><b id="s-campaigns">…</b></div>
+          <div class="st"><span>Chapters registered</span><b id="s-chapters">…</b></div>
+          <div class="st"><span>Ad budget in the safe</span><b id="s-escrow">…</b></div>
+          <div class="st"><span>Your role</span><b id="s-role">-</b></div>
+        </div>
+        <div class="log" id="log"><div>Ready. Every transaction appears here with a link to Etherscan.</div></div>
+      </div>
+      <div>
+        <div class="act"><h4><span class="role role-brand">Brand</span> Lock budget for 5 ads</h4><p>Puts 10 TELLR (Rp100) into the automatic safe. Needs 2 confirmations: allow, then lock.</p>
+          <button class="pill small" id="a-campaign"><i class="fa-solid fa-lock"></i> Lock 10 TELLR</button></div>
+        <div class="act"><h4><span class="role role-val">Validator</span> Confirm 1 real view</h4><p>Only Tellr's validator wallet may do this. Any other wallet is rejected: that is the anti-bot rule.</p>
+          <div class="row"><input id="i-camp" type="number" min="1" placeholder="campaign #" aria-label="Campaign number"><input id="i-reader" class="wide" placeholder="reader address (default: you)" aria-label="Reader address"></div>
+          <div class="row" style="margin-top:8px"><button class="pill small" id="a-view"><i class="fa-solid fa-circle-check"></i> Confirm view (+1.4 TELLR to reader)</button></div></div>
+        <div class="act"><h4><span class="role role-writer">Writer</span> Register a chapter</h4><p>Stamps the fingerprint (SHA-256) of your text on the blockchain. The same text can't be registered twice.</p>
+          <textarea id="i-text" aria-label="Chapter text">Chapter 13. The sky over the harbour turned orange, and Laras finally opened the letter.</textarea>
+          <button class="pill small" id="a-register"><i class="fa-solid fa-fingerprint"></i> Register chapter</button></div>
+        <div class="act"><h4><span class="role role-reader">Reader</span> Unlock a chapter</h4><p>Pays 7 TELLR: 6.3 to the writer, 0.7 to Tellr. Needs 2 confirmations: allow, then unlock.</p>
+          <div class="row"><input id="i-chapter" type="number" min="1" placeholder="chapter #" aria-label="Chapter number"><button class="pill small" id="a-unlock"><i class="fa-solid fa-unlock"></i> Unlock (7 TELLR)</button></div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ROADMAP -->
+<section class="sec-grey" id="roadmap"><div class="wrap">
+  <h2>Tellr Roadmap 1.0</h2>
+  <p class="lead" style="max-width:760px">From a working testnet prototype to a public launch with an OJK-licensed exchange.</p>
+  <div class="road">
+    <div class="m past"><div class="when">Dec 2026 · done</div><h4>Prototype</h4><ul><li>Business design, token model and white paper</li><li>3 contracts live on Sepolia; demo website</li><li>8/8 tests pass, code verified</li></ul></div>
+    <div class="m"><div class="when">Q1 2027</div><h4>Pilot</h4><ul><li>Application to OJK&rsquo;s regulatory sandbox</li><li>Closed test with 20 writers</li><li>First 3 local brands</li></ul></div>
+    <div class="m"><div class="when">Q2 2027</div><h4>Beta app</h4><ul><li>Android app with a built-in wallet</li><li>Bot checks on real phones</li><li>Security audit of the contracts</li></ul></div>
+    <div class="m"><div class="when">Q3 2027</div><h4>Public launch</h4><ul><li>Public token sale (55%), within OJK&rsquo;s rules</li><li>Listing on an OJK-licensed exchange</li><li>Move to a low-fee Layer-2 network</li></ul></div>
+    <div class="m"><div class="when">2028</div><h4>Grow</h4><ul><li>Self-serve dashboard for brands</li><li>Public reports on the attention check</li><li>Audio stories, comics, more languages</li></ul></div>
+  </div>
+</div></section>
+
+<!-- COMPETITION -->
+<section id="compare"><div class="wrap">
+  <h2>How Tellr compares</h2>
+  <div class="cards c4" style="margin-top:30px">
+    <div class="card vs" style="border:1px solid var(--line);border-top-width:4px"><div class="lbl">Webtoon</div><h3>Ad Pass</h3><ul><li>Watch a short ad to open an episode for a while</li><li>The reader gets nothing back</li><li>The writer's share is not visible</li></ul></div>
+    <div class="card vs" style="border:1px solid var(--line);border-top-width:4px"><div class="lbl">Wattpad</div><h3>Coins and Premium</h3><ul><li>Readers pay cash for coins or a subscription</li><li>Coins only work inside Wattpad</li><li>Payouts are decided by the platform</li></ul></div>
+    <div class="card vs" style="border:1px solid var(--line);border-top-width:4px"><div class="lbl">BAT · Brave</div><h3>Paid attention</h3><ul><li>Users get 70% of ad revenue in BAT</li><li>Built for a browser, not for stories</li><li>Writers are not paid by readers' ads</li></ul></div>
+    <div class="card vs us" style="border:1px solid #cfcaf7;border-top-width:4px"><div class="lbl" style="color:var(--indigo)">Tellr</div><h3>Ads pay the writer</h3><ul><li>5 ads unlock 1 chapter, no cash needed</li><li>Brand money flows reader → writer</li><li>The split is code anyone can check</li></ul></div>
+  </div>
+</div></section>
+
+<!-- TEAM -->
+<section class="sec-grey" id="team"><div class="wrap">
+  <h2 class="center">Tellr is built by</h2>
+  <div class="cards c4" style="margin-top:34px">
+    <div class="card member"><div class="avatar" style="background:linear-gradient(135deg,#5246e0,#8a34d6)">NS</div><b>Naishilla Suci Rahmadita</b><span>ICT Business Management</span></div>
+    <div class="card member"><div class="avatar" style="background:linear-gradient(135deg,#e8408e,#ff6b3d)">DS</div><b>Devina Sofie Nadifah</b><span>ICT Business Management</span></div>
+    <div class="card member"><div class="avatar" style="background:linear-gradient(135deg,#ff6b3d,#f2b705)">NR</div><b>Najla Rihhadatul Amir</b><span>ICT Business Management</span></div>
+    <div class="card member"><div class="avatar" style="background:linear-gradient(135deg,#283650,#5246e0)">MZ</div><b>M Zayyan Ash Shadiqi</b><span>ICT Business Management</span></div>
+  </div>
+  <p class="center" style="margin-top:22px;color:var(--muted)">Telkom University · Final project, blockchain business design · 2026</p>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap faq">
+  <h2>FAQ</h2>
+  <div style="margin-top:24px">
+    <details><summary>Why does Tellr need a blockchain?</summary><div class="a">The money has to be trusted by three sides at once. The smart contract holds the brand's budget, pays only views the validator confirmed, and splits the money 70/30 and 90/10 by rules anyone can read. Without it, every number would have to be taken on trust.</div></details>
+    <details><summary>Why would anyone buy TELLR?</summary><div class="a">Brands must buy TELLR to advertise on Tellr. Readers who don't want ads can buy 7 TELLR to unlock a chapter. Writers can buy TELLR to promote their own stories.</div></details>
+    <details><summary>What does each side gain?</summary><div class="a">Brands pay only for real viewers. Readers read chapters without paying cash. Writers get Rp63 of every Rp100 and proof that the story is theirs. Tellr keeps a 30% cut of ads and 10% of chapters.</div></details>
+    <details><summary>Where does the readers' TELLR come from?</summary><div class="a">From brands. Every TELLR a reader earns was paid by a brand for a real ad view. There are no free coins and no new coins are created.</div></details>
+    <details><summary>How does Tellr make money?</summary><div class="a">From a 30% cut of every ad view, a 10% cut of every chapter unlock, and ads that writers buy to promote their own stories. The first token sale is start-up money to build the app, not monthly income.</div></details>
+    <details><summary>Is this a Ponzi scheme or a reward app?</summary><div class="a">No. A Ponzi pays old members with money from new members. Tellr pays from brands' ad budgets, which is real business spending. It is not a reward or discount app either: TELLR is used to pay for chapters and ads, and it can be sold.</div></details>
+    <details><summary>How does Tellr stop bots?</summary><div class="a">On the phone: real-device checks, the ad must be watched to the end, one account per phone number and a daily limit. On the blockchain: only Tellr's validator can confirm a view, and every view ID can be paid only once.</div></details>
+    <details><summary>Is crypto legal in Indonesia?</summary><div class="a">Crypto is a legal asset supervised by OJK, but it cannot be used to pay for goods or services. Writers and brands swap TELLR for rupiah only on an OJK-licensed exchange, and Tellr will test the chapter-unlock step in OJK&rsquo;s regulatory sandbox before the public launch. Details are in <a href="whitepaper.html#ch-6">section 6 of the white paper</a>.</div></details>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>
+    <a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b3d"/><stop offset=".5" stop-color="#e8408e"/><stop offset="1" stop-color="#5246e0"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#lg2)"/><path d="M24 15c-4-3-10-4-14-3v21c4-1 10 0 14 3 4-3 10-4 14-3V12c-4-1-10 0-14 3z" fill="#fff"/><path d="M24 15v21" stroke="#5246e0" stroke-width="2.4"/></svg>Tellr Token</a>
+    <p style="margin-top:14px;font-size:.92rem">TELLR is the token behind Tellr, where readers earn from their attention, brands pay only for real people, and writers keep 90% of every chapter.</p>
+  </div>
+  <div><h4>Overview</h4><a href="#how">How it works</a><a href="#token">TELLR token</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a></div>
+  <div><h4>Developers</h4><a href="https://github.com/shofie-ui/tellr" id="gh-link-2" target="_blank" rel="noopener">GitHub</a><a href="https://sepolia.etherscan.io/address/0x963253b3228197c67305b4163675d5565880906a#code" target="_blank" rel="noopener">TellrToken</a><a href="https://eth-sepolia.blockscout.com/address/0xd08c4a97c5824d6d6b510b8ec788fea8ec7dfe6c?tab=contract" target="_blank" rel="noopener">TellrAds</a><a href="https://eth-sepolia.blockscout.com/address/0x70919b837e79bf4548043cd8c8678c89161dd51c?tab=contract" target="_blank" rel="noopener">TellrChapters</a></div>
+  <div><h4>Resources</h4><a href="whitepaper.html">White paper</a><a href="whitepaper.pdf" target="_blank" rel="noopener">White paper (PDF)</a><a href="#demo">Try the demo</a><a href="#team">Team</a></div>
+  <div class="fine">Tellr is a student prototype for a university course. The contracts run on the Sepolia testnet, where TELLR has no real money value. Nothing on this site is an offer to buy or sell tokens.</div>
+</div></footer>
+
+<script src="app.js"></script>
+<script src="wp-links.js"></script>
+</body>
+</html>
